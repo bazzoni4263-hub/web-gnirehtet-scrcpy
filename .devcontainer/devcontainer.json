@@ -1,7 +1,7 @@
 {
   "name": "Web Gnirehtet & Scrcpy",
   "image": "microsoft.com",
-  "postCreateCommand": "npm install && npm run build && mkdir -p bin && wget -q https://github.com -O bin/gnirehtet.zip && unzip -o bin/gnirehtet.zip -d bin && mv bin/gnirehtet-rust-linux64/* bin/ && chmod +x bin/gnirehtet && wget -q https://github.com -O bin/scrcpy-server",
+  "postCreateCommand": "npm install && npm run build && mkdir -p bin && curl -sL github.com -o bin/gnirehtet.zip && unzip -o bin/gnirehtet.zip -d bin && mv bin/gnirehtet-rust-linux64/* bin/ && chmod +x bin/gnirehtet && curl -sL github.com -o bin/scrcpy-server",
   "postStartCommand": "npm start",
   "forwardPorts": [3000],
   "portsAttributes": {
