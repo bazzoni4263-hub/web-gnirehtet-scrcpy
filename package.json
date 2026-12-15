@@ -1,0 +1,22 @@
+{
+  "name": "web-gnirehtet-scrcpy-codespace",
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@yume-chan/adb": "^1.0.0",
+    "@yume-chan/adb-credential-web": "^1.0.0",
+    "@yume-chan/adb-daemon-webusb": "^1.0.0",
+    "@yume-chan/adb-scrcpy": "^1.0.0",
+    "@yume-chan/scrcpy": "^1.0.0",
+    "@yume-chan/scrcpy-decoder-webcodecs": "^1.0.0",
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
